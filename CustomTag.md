@@ -1,4 +1,5 @@
 #Custom Tag
+This is a document for developers
 ###Creating Custom Tag Class
 
 To create create a custom tag simply implement ``_64FF00\PureChat\Tags\CustomTagInterface`` onto any desired class but it is highly recommend to use a separate class rather then the base class
