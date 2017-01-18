@@ -38,8 +38,21 @@ Lets start from the basic
 
 ####About getAllTags
 
-[TODO]
+the suffix should be lower cased letters only and at least 3 character long,
+
+the functionName(inside the suffix) should be the name of the function that will get called
+
+the function itself should have a parameter of ``Player $player`` as that is what will be passed when it is called, and it is expected to return a string
+
+the function will be called when associated suffix is used, when executing the function is expected to handle all exceptions and throwable with a catch statement, if any exception get thrown PC will remove the tag for it's own safety
+
 
 ###Registering Custom Tag To PureChat
 
-[TODO]
+In order to register a tag you just created you will have to call registerCustomTag(CustomTagInterface $tag, $quite, $detail)
+
+$tag should be the tag itself
+
+$quite will suppress thrown exception
+
+$detail will return the details IF an error occurred
